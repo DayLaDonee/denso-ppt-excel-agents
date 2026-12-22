@@ -1,0 +1,7 @@
+symbol_id,visual_element,color_hex,meaning,usage_rule
+CALLOUT_01,Vòng tròn đánh số (① ② ③),#DC0032,Thứ tự thao tác tuần tự,Đặt sát góc trên bên trái vùng thao tác; tối đa 5 số trên 1 ảnh
+CALLOUT_02,Khung chữ nhật viền liền 2.25pt,#DC0032,Nút bấm hoặc ô bắt buộc thao tác,Không che khuất chữ trên nút; chừa lề 2–3px
+CALLOUT_03,Mũi tên thẳng dày 2pt,#1D4ED8,Hướng di chuyển hoặc kết nối bước,Chỉ vẽ khi cần nối giữa 2 vùng xa nhau trên màn hình
+CALLOUT_04,Khung nét đứt kèm icon ⚠️,#D97706,Điểm dễ nhầm lẫn / Cảnh báo cần chú ý,Luôn đi kèm 1 dòng mô tả ngắn lý do cần chú ý
+CALLOUT_05,Dấu tích xanh (✅) / X đỏ (❌),#16A34A / #DC2626,So sánh trạng thái Đúng (OK) và Sai (NG),Dùng cạnh nhau khi cần minh họa lỗi thao tác phổ biến
+CALLOUT_06,Hộp che mờ (Blur / Khối xám),#6B7280,Ẩn dữ liệu nhạy cảm trên ảnh chụp,"Bắt buộc che mật khẩu, mã nhân viên, giá và thông tin khách hàng"

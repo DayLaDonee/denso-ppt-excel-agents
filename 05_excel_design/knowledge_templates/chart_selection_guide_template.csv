@@ -1,0 +1,7 @@
+goal,recommended_chart_en,alternative_chart_en,best_for,avoid_when
+So sánh các nhóm/dây chuyền,Clustered Bar Chart (Ngang),Clustered Column Chart (Dọc),Nhãn tên nhóm dài hoặc có từ 5–10 hạng mục,Quá 12 nhóm chưa gom nhóm "Khác"
+Xu hướng theo thời gian,Line Chart (Đường),Column Chart (nếu <= 6 mốc),Theo dõi KPI theo ngày/tuần/tháng/quý,Vẽ quá 5 đường chồng chéo nhau
+So sánh Thực tế vs Kế hoạch + Tỷ lệ %,Combo Chart (Column + Line),Clustered Column + Đường mục tiêu,Hiển thị đồng thời sản lượng (cột) và % đạt (đường),Cả 2 chỉ số cùng 1 đơn vị (không cần trục phụ)
+Tìm nguyên nhân lớn nhất (80/20),Pareto Chart (Cột giảm dần + % tích lũy),Sorted Horizontal Bar Chart,Phân tích lỗi NG / thời gian dừng máy (Downtime),Dữ liệu chưa sắp xếp giảm dần
+Cơ cấu / Tỷ trọng thành phần,100% Stacked Bar Chart,Donut / Pie Chart (chỉ khi <= 4 phần),So sánh tỷ trọng giữa nhiều kỳ hoặc nhiều dây chuyền,Có từ 5 mảnh trở lên hoặc cần so sánh chính xác
+Biến động cộng dồn (Đầu kỳ -> Cuối kỳ),Waterfall Chart,Bridge Table,Phân tích tăng/giảm chi phí hoặc chênh lệch sản lượng,Không có điểm đầu và điểm cuối rõ ràng

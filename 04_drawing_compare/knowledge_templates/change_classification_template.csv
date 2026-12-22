@@ -1,0 +1,7 @@
+class_id,change_category,default_risk_level,examples,mandatory_check
+CHG_01,Kích thước & Hình học,Cao,Đổi chiều dài/đường kính/góc/vị trí lỗ,Kiểm tra lắp ghép & sửa khuôn/jig
+CHG_02,Dung sai & Độ nhám,Cao,Siết dung sai ±0.1 -> ±0.05 hoặc đổi độ phẳng/độ đồng tâm,Kiểm tra Cpk & thiết bị đo QC
+CHG_03,Vật liệu & Xử lý bề mặt,Cao,Đổi mác thép/nhựa/lớp mạ/nhiệt luyện,Cập nhật BOM & đánh giá lại độ bền/nhà cung cấp
+CHG_04,Ghi chú kỹ thuật & QC,Trung bình,Thêm yêu cầu kiểm tra ngoại quan/đóng gói/nhãn,Cập nhật tiêu chuẩn QC & SOP hiện trường
+CHG_05,Cấu trúc / Layout slide-bảng,Trung bình,Thêm hoặc xóa bước quy trình/cột dữ liệu/hình chiếu,Rà soát lại mạch hướng dẫn & công thức liên kết
+CHG_06,Thông tin quản lý (Title Block),Thấp,Đổi số Rev/ngày phát hành/người duyệt/lỗi chính tả,Đảm bảo đồng bộ mã tài liệu & lịch sử sửa đổi

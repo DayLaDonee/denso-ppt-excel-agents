@@ -1,0 +1,8 @@
+check_id,category,severity,criterion,pass_example,fail_example
+CHK_01,Tính nhất quán số liệu,Cao,Các số liệu cùng chỉ số giữa Summary và Detail phải khớp 100% và rõ đơn vị,Slide 1 và Slide 4 đều ghi OEE 84.5% (T10),Slide 1 ghi 84.5% nhưng Slide 4 ghi 85.2% không giải thích
+CHK_02,Action Title,Cao,Mỗi slide báo cáo có 1 tiêu đề dạng kết luận (<= 15 từ),Giảm 35% thời gian đổi mã nhờ chuẩn hóa jig,Tình hình cải tiến dây chuyền tháng 10
+CHK_03,Mạch logic (Pyramid),Cao,Nguyên nhân gốc và đối sách phải khớp trực tiếp 1-1,3 nguyên nhân chính có đủ 3 đối sách tương ứng,Nêu 3 nguyên nhân nhưng chỉ đề xuất giải pháp cho 1 nguyên nhân
+CHK_04,Hành động rõ ràng,Cao,Mọi Action Item phải có đủ Việc - PIC - Deadline,Chuẩn hóa checklist - Anh A - 2026-11-15,Sẽ sớm cập nhật lại quy trình trong thời gian tới
+CHK_05,Mật độ chữ,Trung bình,Tối đa 5 bullet/slide; mỗi bullet <= 18 từ; ưu tiên bảng/chart,3 bullet ngắn kèm biểu đồ cột,Đoạn văn 10 dòng chữ liền nhau không ngắt ý
+CHK_06,Trực quan & Nhãn biểu đồ,Trung bình,Biểu đồ có tên trục/đơn vị và làm nổi bật điểm trọng tâm,Biểu đồ có đường mục tiêu và nhãn số tại tháng lỗi cao,Biểu đồ tròn 12 mảnh không nhãn số
+CHK_07,Ngôn ngữ & Thuật ngữ,Thấp,Không lỗi chính tả; chú thích rõ thuật ngữ viết tắt cho người ngoài phòng ban,Giải thích viết tắt ở lần xuất hiện đầu tiên hoặc chân trang,Dùng nhiều mã nội bộ không có chú thích
