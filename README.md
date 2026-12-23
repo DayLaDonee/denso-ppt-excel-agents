@@ -46,14 +46,15 @@ flowchart TD
 | Thư mục / File | Vai trò |
 | :--- | :--- |
 | `docs/copilot_studio_setup_guide.md` | Hướng dẫn từng bước bấm nút tạo Orchestrator & 5 Sub-agents trên Copilot Studio |
+| `docs/tools_setup_guide.md` | Hướng dẫn bật tự động hóa `Tools (+)` (Power Automate Agent Flows + Office Scripts) & `Triggers (+)` cho S5 & S1 |
 | `docs/git_versioning_guide.md` | Hướng dẫn gắn Git Tag, so sánh diff và khôi phục phiên bản cũ (rollback) |
 | `docs/output_standards.md` | Quy chuẩn định dạng đầu ra dùng chung (Action Title, nhãn vùng `[VISUAL]`/`[CALLOUT]`, quy tắc chống bịa) |
 | `00_orchestrator/` | **Parent Agent** (`CREATIVE-O-Orchestrator`) — định tuyến, làm rõ ngữ cảnh & ghép luồng Excel ↔ PPT |
-| `01_ppt_report/` | **S1** (`CREATIVE-S1-PPT-Report`) — dựng mạch báo cáo, thiết kế blueprint từng slide, rút gọn executive deck |
+| `01_ppt_report/` | **S1** (`CREATIVE-S1-PPT-Report`) — dựng slide báo cáo + `tools/` (`S1-Create-PPT-Draft-Pack` & macro VBA tùy chọn) |
 | `02_ppt_manual/` | **S2** (`CREATIVE-S2-PPT-Manual`) — dựng slide hướng dẫn sử dụng, chỉ dẫn ảnh/callout, tạo 1-page cheat sheet |
 | `03_deck_reader/` | **S3** (`CREATIVE-S3-Deck-Reader`) — tóm tắt slide dài, trích xuất KPI & Action Items, phản biện logic/mật độ chữ |
 | `04_drawing_compare/` | **S4** (`CREATIVE-S4-Drawing-Compare`) — so sánh 2 phiên bản bản vẽ/slide (Rev A vs Rev B), lập bảng Diff & đánh giá tác động |
-| `05_excel_design/` | **S5** (`CREATIVE-S5-Excel-Design`) — thiết kế layout Dashboard KPI, khuyến nghị biểu đồ, viết Office Script / VBA |
+| `05_excel_design/` | **S5** (`CREATIVE-S5-Excel-Design`) — thiết kế Dashboard KPI + `tools/` (2 Office Scripts `.ts` & 2 Agent Flows chạy trực tiếp trên Excel) |
 
 ---
 
@@ -68,10 +69,12 @@ flowchart TD
 3. Tạo **Orchestrator** (`00_orchestrator/`):
    - Dán `instructions.md`, thêm 3 `skills/`, tắt **`Search all websites`**, bật **`Memory = On`**.
    - Vào **Connected agents (+)** gắn cả 5 Sub-agents vừa tạo.
-4. Kiểm thử bằng bộ câu test trong từng `config_checklist.md` trên tab **Preview**, sau đó bấm **Publish**.
+4. Bật lớp **tự động hóa (`Tools (+)`) cho S5 & S1** theo [Hướng dẫn cấu hình Tools & Triggers](docs/tools_setup_guide.md).
+5. Kiểm thử bằng bộ câu test trong từng `config_checklist.md` trên tab **Preview**, sau đó bấm **Publish**.
 
 ---
 
 ## 4. Lịch sử phiên bản (Releases / Tags)
 
 - `v0.1-scaffold`: Khởi tạo khung kiến trúc hoàn chỉnh (1 Orchestrator + 5 Sub-agents, 18 Skills chuẩn 4 phần, bộ Knowledge Templates & tài liệu triển khai).
+- `v0.2-tools-s1-s5`: Bổ sung lớp tự động hóa Đợt 1 cho **S5 (Excel)** và **S1 (PowerPoint)** gồm 2 Office Scripts, 3 Power Automate Agent Flows (`S5-Format-Excel-Report`, `S5-Extract-Excel-KPI`, `S1-Create-PPT-Draft-Pack`), macro VBA tùy chọn và hướng dẫn bật `Tools (+)` / `Triggers (+)`.

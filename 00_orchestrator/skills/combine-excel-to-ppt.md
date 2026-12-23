@@ -12,9 +12,12 @@ Khi một yêu cầu đòi hỏi chuỗi xử lý liên hoàn từ **2 Sub-agent
 
 ## 3. Các bước xử lý (Steps)
 1. Xác định chuỗi Sub-agent cần chạy theo thứ tự dữ liệu (Bước 1 tạo đầu vào chuẩn cho Bước 2).
-2. Gọi **Sub-agent 1** để tạo phần dữ kiện/phân tích cốt lõi (ví dụ: bảng Diff từ S4 hoặc thiết kế biểu đồ từ S5).
-3. Chuyển kết quả đã chuẩn hóa của Sub-agent 1 (giữ nguyên mọi số liệu gốc và nhãn `[CẦN XÁC NHẬN]`) sang **Sub-agent 2** để dựng cấu trúc slide/tài liệu cuối.
-4. Hợp nhất 2 đầu ra thành 1 phản hồi thống nhất, đánh số rõ Phần 1 (Phân tích / Excel) và Phần 2 (PowerPoint Blueprint), loại bỏ nội dung trùng lặp.
+2. Gọi **Sub-agent 1** để tạo phần dữ kiện/phân tích cốt lõi:
+   - Nếu người dùng đưa **đường dẫn file `.xlsx` trên SharePoint** → yêu cầu `CREATIVE-S5-Excel-Design` chạy Tool `S5-Extract-Excel-KPI` (và `S5-Format-Excel-Report` nếu có yêu cầu format) để lấy số liệu thực tế.
+   - Nếu người dùng dán bảng chữ/bản vẽ → chạy các skill phân tích tương ứng ở S5 hoặc S4.
+3. Chuyển kết quả đã chuẩn hóa của Sub-agent 1 (giữ nguyên mọi số liệu gốc và nhãn `[CẦN XÁC NHẬN]`) sang **Sub-agent 2** (`CREATIVE-S1-PPT-Report` hoặc `S2`).
+   - Nếu người dùng yêu cầu **xuất sẵn gói file slide trên SharePoint** → hướng dẫn S1 gọi luôn Tool `S1-Create-PPT-Draft-Pack` và trả về đường link thư mục/file.
+4. Hợp nhất 2 đầu ra thành 1 phản hồi thống nhất, đánh số rõ Phần 1 (Phân tích / Excel) và Phần 2 (PowerPoint Blueprint / Link gói slide), loại bỏ nội dung trùng lặp.
 
 ## 4. Mẫu kết quả (Output)
 ```markdown
